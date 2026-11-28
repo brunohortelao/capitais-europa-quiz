@@ -1,0 +1,17 @@
+# Artefactos de compilação do PyInstaller
+build/
+dist/
+*.spec
+*.exe
+
+# Cache e ambientes virtuais Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Configurações locais de IDEs
+.vscode/
+.idea/
